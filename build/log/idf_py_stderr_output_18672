@@ -1,0 +1,10 @@
+Command: ninja flash
+ERROR: A fatal error occurred: Failed to connect to ESP32-C6: No serial data received.
+For troubleshooting steps visit: https://docs.espressif.com/projects/esptool/en/latest/troubleshooting.html
+CMake Error at C:/esp/v6.1/esp-idf/components/esptool_py/run_serial_tool.cmake:142 (message):
+  
+  C:/Espressif/tools/python/v6.1/venv/Scripts/python.exe;-m;esptool;--chip;esp32c6
+  failed.
+
+
+
